@@ -1,3 +1,3 @@
-FROM ghcr.io/linuxserver/baseimage-ubuntu:resolute-8643a1b2-ls35@sha256:0f3e3707816d259db1077c1d50e3e974c9424797250388f77ccfcf8df904e48e
+FROM ghcr.io/linuxserver/baseimage-ubuntu:resolute-3ee0794b-ls36@sha256:73a0df21802a013ddde8e819eb0b13ab1047bd83f8269ecfcfc9d283b39fc9fe
 LABEL org.opencontainers.image.source=https://github.com/Jgigantino31/Kiwix
 RUN apt-get update && apt-get -y install git kiwix-tools nano wget
